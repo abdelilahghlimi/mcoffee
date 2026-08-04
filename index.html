@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCOFFEE | نكهة القهوة التي تستحقها - متجر القهوة الفاخرة</title>
+    <meta name="description" content="اكتشف أجود أنواع القهوة المختارة بعناية من MCOFFEE. تجربة استثنائية ونكهة فاخرة في كل فنجان. اطلب الآن مع التوصيل السريع.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <div class="announcement-content">
+                <span><i class="fa-solid fa-circle-check icon-green"></i> التوصيل فقط بـ 30 درهم</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-truck icon-truck"></i> التوصيل مجاني ابتداءً من 2 كيلوغرام</span>
+            </div>
+            <div class="announcement-content" aria-hidden="true">
+                <span><i class="fa-solid fa-circle-check icon-green"></i> التوصيل فقط بـ 30 درهم</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-truck icon-truck"></i> التوصيل مجاني ابتداءً من 2 كيلوغرام</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="logo/logo.jpg" alt="MCOFFEE Logo" id="main-logo" onerror="this.onerror=null; this.src='logo.png';">
+                <span class="brand-text">MCOFFEE</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#products" class="nav-link">منتجاتنا</a></li>
+                <li><a href="#about" class="nav-link">من نحن</a></li>
+                <li><a href="#location" class="nav-link">الموقع</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-cart-wrapper" onclick="toggleCartDrawer()">
+                <button class="nav-cart-btn" aria-label="سلة التسوق">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="تنسيق القائمة">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="video background.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+
+        <div class="hero-content" data-scroll>
+            <span class="luxury-badge"><i class="fa-solid fa-crown"></i> تجربة استثنائية لقهوة فاخرة</span>
+            <h1 class="hero-title">نكهة القهوة التي تستحقها</h1>
+            <p class="hero-subtitle">أفضل أنواع القهوة المختارة بعناية لتمنحك تجربة استثنائية في كل فنجان.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-gold ripple-btn">
+                    <span>اطلب الآن</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <span>اكتشف المزيد</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="sub-heading">تشكيلاتنا الفاخرة</span>
+                <h2 class="section-title">منتجاتنا المختارة</h2>
+                <div class="gold-divider"><span><i class="fa-solid fa-coffee"></i></span></div>
+                <p class="section-description">استمتع بتشكيلتنا الحصرية المصنوعة من أجود حبوب القهوة العالمية المتوازنة بعناية.</p>
+            </div>
+
+            <div class="products-grid">
+                
+                <!-- Product Card 1 -->
+                <div class="product-card" data-scroll data-product="Le bouquet gris">
+                    <div class="card-image-wrap">
+                        <span class="product-tag">الأكثر مبيعاً</span>
+                        <img src="Le bouquet gris.jpg" alt="Le bouquet gris" class="product-img" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="addToCart('Le bouquet gris', event)">
+                                <i class="fa-solid fa-cart-plus"></i> إضافة للسلة
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="coffee-type"><i class="fa-solid fa-seedling"></i> 20% Arabica</span>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="product-title">Le bouquet gris</h3>
+                        <p class="product-desc">خليط أفضل أصول الارابيكا والروبوستا لتوفير أفضل وأجود أنواع القهوة من أجل استمتاع الزبائن بأفضل تجربة مع الاسبريسو</p>
+                        <div class="product-specs">
+                            <span class="spec-chip"><i class="fa-solid fa-fire"></i> الشدة: 8/10</span>
+                            <span class="spec-chip"><i class="fa-solid fa-temperature-half"></i> التحميص: متوسط</span>
+                            <span class="spec-chip"><i class="fa-solid fa-weight-hanging"></i> 1000 غرام</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-label">السعر</span>
+                                <span class="price-val">140 <small>درهم</small></span>
+                            </div>
+                            <button class="btn btn-card ripple-btn" onclick="addToCart('Le bouquet gris', event)">
+                                <span>أضف إلى السلة</span>
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card" data-scroll data-product="Le bouquet mauve">
+                    <div class="card-image-wrap">
+                        <span class="product-tag luxury">مزيج فاخر</span>
+                        <img src="Le bouquet mauve.jpg" alt="Le bouquet mauve" class="product-img" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="addToCart('Le bouquet mauve', event)">
+                                <i class="fa-solid fa-cart-plus"></i> إضافة للسلة
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="coffee-type"><i class="fa-solid fa-seedling"></i> 20% Arabica / 80% Robusta</span>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="product-title">Le bouquet mauve</h3>
+                        <p class="product-desc">مزيج من الارابيكا والروبوستا الخالصة من أفضل الاصول يضمن لك كريمة عالية القوام مع طعم لا يقاوم لمحبي الاسبريسو</p>
+                        <div class="product-specs">
+                            <span class="spec-chip"><i class="fa-solid fa-fire"></i> الشدة: 9/10</span>
+                            <span class="spec-chip"><i class="fa-solid fa-temperature-half"></i> التحميص: داكن</span>
+                            <span class="spec-chip"><i class="fa-solid fa-weight-hanging"></i> 1000 غرام</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-label">السعر</span>
+                                <span class="price-val">130 <small>درهم</small></span>
+                            </div>
+                            <button class="btn btn-card ripple-btn" onclick="addToCart('Le bouquet mauve', event)">
+                                <span>أضف إلى السلة</span>
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card" data-scroll data-product="Le bouquet bleu">
+                    <div class="card-image-wrap">
+                        <span class="product-tag soft">نكهة هادئة</span>
+                        <img src="Le bouquet bleu.jpg" alt="Le bouquet bleu" class="product-img" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="addToCart('Le bouquet bleu', event)">
+                                <i class="fa-solid fa-cart-plus"></i> إضافة للسلة
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="coffee-type"><i class="fa-solid fa-seedling"></i> 10% Arabica</span>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="product-title">Le bouquet bleu</h3>
+                        <p class="product-desc">مزيج الارابيكا والروبوستا المستخلصة من أفضل الاصول لضمان مذاق وكريمة لقهوة مختصة يصعب الاستغناء عنها</p>
+                        <div class="product-specs">
+                            <span class="spec-chip"><i class="fa-solid fa-fire"></i> الشدة: 10/10</span>
+                            <span class="spec-chip"><i class="fa-solid fa-temperature-half"></i> التحميص: متوسط</span>
+                            <span class="spec-chip"><i class="fa-solid fa-weight-hanging"></i> 1000 غرام</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-label">السعر</span>
+                                <span class="price-val">120 <small>درهم</small></span>
+                            </div>
+                            <button class="btn btn-card ripple-btn" onclick="addToCart('Le bouquet bleu', event)">
+                                <span>أضف إلى السلة</span>
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card" data-scroll data-product="Le bouquet browny">
+                    <div class="card-image-wrap">
+                        <span class="product-tag intense">طاقة مركزة</span>
+                        <img src="Le bouquet rouge.jpg" alt="Le bouquet browny" class="product-img" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="addToCart('Le bouquet browny', event)">
+                                <i class="fa-solid fa-cart-plus"></i> إضافة للسلة
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="coffee-type"><i class="fa-solid fa-bolt"></i> 5% Arabica / 95% Robusta</span>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <h3 class="product-title">Le bouquet browny</h3>
+                        <p class="product-desc">☕ 5% أرابيكا – 95% روبوستا — قوي مع لمسة نعومة.<br>خليط يغلب عليه الروبوستا مع 5% أرابيكا لإضافة لمسة عطرية خفيفة.<br>يحافظ على القوة والكريما العالية، مع توازن بسيط يقلل من حدّة المرارة.<br><strong>مناسب لـ:</strong> الاستهلاك اليومي، الإسبريسو، المقاهي.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-label">السعر</span>
+                                <span class="price-val">125 <small>درهم</small></span>
+                            </div>
+                            <button class="btn btn-card ripple-btn" onclick="addToCart('Le bouquet browny', event)">
+                                <span>أضف إلى السلة</span>
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 (Centered on last row for Desktop) -->
+                <div class="product-card centered-card" data-scroll data-product="Le bouquet vert">
+                    <div class="card-image-wrap">
+                        <span class="product-tag classic">طعم أصيل</span>
+                        <img src="Le bouquet vert.jpg" alt="Le bouquet vert" class="product-img" loading="lazy">
+                        <div class="image-overlay">
+                            <button class="quick-view-btn" onclick="addToCart('Le bouquet vert', event)">
+                                <i class="fa-solid fa-cart-plus"></i> إضافة للسلة
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="coffee-type"><i class="fa-solid fa-leaf"></i> 100% Robusta</span>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                        <h3 class="product-title">Le bouquet vert</h3>
+                        <p class="product-desc">☕ 100% روبوستا — قوي • مركز • نسبة كافيين عالية.<br>خليط مصنوع من حبوب قهوة روبوستا 100%، يتميز بمذاق قوي وجسم ثقيل وكريما كثيفة.<br>نكهته واضحة مع لمسة مرّة وقوة عالية في الكافيين، مما يجعله مثالياً لعشاق القهوة القوية والإسبريسو المركز.<br><strong>مناسب لـ:</strong> الإسبريسو، المقاهي، ومحبي القهوة القوية جداً.</p>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="price-label">السعر</span>
+                                <span class="price-val">115 <small>درهم</small></span>
+                            </div>
+                            <button class="btn btn-card ripple-btn" onclick="addToCart('Le bouquet vert', event)">
+                                <span>أضف إلى السلة</span>
+                                <i class="fa-solid fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-col" data-scroll>
+                    <div class="about-img-frame">
+                        <img src="1.jpeg" alt="MCOFFEE Brand Experience" class="about-img main-about" loading="lazy">
+                        <div class="small-img-floating">
+                            <img src="2.jpeg" alt="Coffee Preparation" loading="lazy">
+                        </div>
+                        <div class="experience-badge">
+                            <span class="number">+10</span>
+                            <span class="label">سنوات التميز</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-col" data-scroll>
+                    <span class="sub-heading">رؤيتنا وشغفنا</span>
+                    <h2 class="section-title">لماذا تختار MCOFFEE؟</h2>
+                    <p class="about-description">
+                        في MCOFFEE نحرص على اختيار أجود أنواع القهوة بعناية لنقدم لكم مذاقاً فريداً وجودة استثنائية مع خدمة سريعة واهتمام بأدق التفاصيل، لأن رضاكم هو أولويتنا.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                            <div class="feature-info">
+                                <h3>جودة عالية</h3>
+                                <p>حبوب قهوة مختارة يدوياً من أرقى المزارع العالمية.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                            <div class="feature-info">
+                                <h3>مذاق فاخر</h3>
+                                <p>درجات تحميص مدروسة تضمن لك غنى النكهة وحلاوة القوام.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                            <div class="feature-info">
+                                <h3>توصيل سريع</h3>
+                                <p>تصلك قهوتك المفضل طازجة في أقصر وقت ممكن.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                            <div class="feature-info">
+                                <h3>خدمة احترافية</h3>
+                                <p>فريقنا متواجد دائماً لخدمتكم والإجابة على كافة استفساراتكم.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="location" class="map-section">
+        <div class="section-container">
+            <div class="section-header" data-scroll>
+                <span class="sub-heading">زورونا في مقرنا</span>
+                <h2 class="section-title">الموقع الجغرافي</h2>
+                <div class="gold-divider"><span><i class="fa-solid fa-location-dot"></i></span></div>
+                <p class="section-description">نرحب بكم دائماً للاستمتاع بأجواء القهوة الفاخرة.</p>
+            </div>
+
+            <div class="map-wrapper" data-scroll>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.774987114674!2d-7.618!3d33.573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDM0JzIyLjgiTiA3wrAzNycwNC44Ilc!5e0!3m2!1sar!2sma!4v1680000000000!5m2!1sar!2sma" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="MCOFFEE Google Maps Location">
+                </iframe>
+                <div class="map-overlay-card">
+                    <i class="fa-solid fa-store gold-icon"></i>
+                    <h4>MCOFFEE Boutique</h4>
+                    <p><i class="fa-solid fa-clock"></i> مفتوح يومياً من 8:00 صباحاً - 11:00 مساءً</p>
+                    <a href="https://maps.app.goo.gl/zBct5LERqizL6Qsn8" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                        <i class="fa-solid fa-diamond-turn-right"></i> فتح في خرائط Google
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="contact-card-glass" data-scroll>
+                <div class="contact-header">
+                    <span class="sub-heading">تواصل مباشر</span>
+                    <h2 class="section-title">نحن في خدمتكم دائماً</h2>
+                    <p>اختر وسيلة التواصل المناسبة لك وسنكون سعداء بالإجابة على استفساراتك وطلباتك.</p>
+                </div>
+
+                <div class="contact-buttons-group">
+                    <a href="https://wa.me/212752506076" target="_blank" rel="noopener noreferrer" class="contact-btn wa-btn">
+                        <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="btn-text">
+                            <span class="btn-sub">تواصل عبر</span>
+                            <span class="btn-main">WhatsApp</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-left arrow"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/mcoffee.official?igsh=ODBhMGFjem5pMXBo" target="_blank" rel="noopener noreferrer" class="contact-btn ig-btn">
+                        <div class="icon-circle"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="btn-text">
+                            <span class="btn-sub">تابعنا على</span>
+                            <span class="btn-main">Instagram</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-left arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <img src="logo/logo.png" alt="MCOFFEE Logo" onerror="this.onerror=null; this.src='logo.png';">
+                    <span>MCOFFEE</span>
+                </a>
+                <p class="footer-text">العلامة التجارية الأرقى للقهوة المختارة بعناية. نعدكم دائماً بنكهة فريدة وجودة لا تضاهى.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>روابط السريعة</h4>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#products">منتجاتنا</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#location">الموقع</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>تواصل معنا</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/212752506076" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/mcoffee.official?igsh=ODBhMGFjem5pMXBo" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>حقوق النشر © MCOFFEE جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/212752506076" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="اطلب عبر واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">تحدث معنا مباشرة</span>
+    </a>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Product Details Modal -->
+    <div id="details-modal" class="modal-backdrop">
+        <div class="modal-card details-card">
+            <button class="modal-close" onclick="closeDetailsModal()">&times;</button>
+            <div class="details-image-wrap">
+                <img id="details-image" src="" alt="Le bouquet">
+            </div>
+            <div class="details-content">
+                <h2 class="details-title" id="details-title">-</h2>
+                <div class="details-price" id="details-price">-</div>
+                <p class="details-desc" id="details-desc"></p>
+                <div class="details-specs" id="details-specs"></div>
+                <button class="btn btn-gold btn-block ripple-btn" onclick="orderFromDetails()">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span>إضافة إلى السلة</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="order-modal" class="modal-backdrop">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeOrderModal()">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                <h2>تأكيد الطلب الفاخر</h2>
+                <p>قم بملء البيانات التالية لتوجيه طلبك مباشرة عبر WhatsApp</p>
+            </div>
+
+            <form id="order-form" onsubmit="handleOrderSubmit(event)">
+                <div class="form-group">
+                    <label for="fname">الاسم الكامل <span class="req">*</span></label>
+                    <input type="text" id="fname" required placeholder="أدخل اسمك الكامل">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف <span class="req">*</span></label>
+                    <input type="tel" id="phone" required placeholder="06XXXXXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">العنوان الكامل <span class="req">*</span></label>
+                    <textarea id="address" rows="2" required placeholder="أدخل عنوان السكن بالتفصيل"></textarea>
+                </div>
+
+                <div class="summary-box">
+                    <div class="summary-item">
+                        <span>اسم المنتج:</span>
+                        <strong id="modal-product-name">-</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>السعر الإجمالي:</span>
+                        <strong id="modal-product-price" class="gold-text">-</strong>
+                    </div>
+                    <p class="summary-desc" id="modal-product-desc"></p>
+                </div>
+
+                <!-- Hidden inputs for form data preservation -->
+                <input type="hidden" id="hidden-product-name">
+                <input type="hidden" id="hidden-product-price">
+
+                <button type="submit" class="btn btn-gold btn-block ripple-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>تأكيد الطلب عبر WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cart Drawer / Side Modal -->
+    <div id="cart-drawer-backdrop" class="modal-backdrop cart-backdrop" onclick="closeCartDrawer(event)">
+        <div class="cart-drawer" onclick="event.stopPropagation()">
+            <div class="cart-header">
+                <div class="cart-title">
+                    <i class="fa-solid fa-bag-shopping gold-icon"></i>
+                    <h2>سلة التسوق</h2>
+                </div>
+                <button class="modal-close" onclick="closeCartDrawer()">&times;</button>
+            </div>
+
+            <div class="cart-body" id="cart-body">
+                <!-- Cart items dynamically rendered here -->
+            </div>
+
+            <div class="cart-footer">
+                <div class="shipping-notice" id="cart-shipping-notice">
+                    <!-- Shipping notification calculated dynamically -->
+                </div>
+                <div class="cart-summary-line">
+                    <span>مجموع المنتجات:</span>
+                    <span id="cart-subtotal">0 درهم</span>
+                </div>
+                <div class="cart-summary-line">
+                    <span>مصاريف التوصيل:</span>
+                    <span id="cart-shipping">30 درهم</span>
+                </div>
+                <div class="cart-total-line">
+                    <span>المجموع الإجمالي:</span>
+                    <span id="cart-grand-total" class="gold-text">0 درهم</span>
+                </div>
+                <button class="btn btn-gold btn-block ripple-btn" onclick="openOrderFromCart()">
+                    <i class="fa-solid fa-check-double"></i>
+                    <span>متابعة الشراء والتأكيد</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
