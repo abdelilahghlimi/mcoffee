@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCOFFEE | Approvisionnement Professionnel - التزويد المهني بالقهوة</title>
+    <meta name="description" content="خلي قهوتك علينا. عمر المعلومات ديالك وغادي نتواصلو معاك باش نوفرو ليك القهوة المناسبة لمشروعك أو مقهاك.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <div class="announcement-content">
+                <span><i class="fa-solid fa-store icon-gold"></i> تزويد خاص للمقاهي والمطاعم والمؤسسات</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-headset icon-gold"></i> دعم فني واستشارات متخصصة</span>
+            </div>
+            <div class="announcement-content" aria-hidden="true">
+                <span><i class="fa-solid fa-store icon-gold"></i> تزويد خاص للمقاهي والمطاعم والمؤسسات</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-headset icon-gold"></i> دعم فني واستشارات متخصصة</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="logo/logo.jpg" alt="MCOFFEE Logo" id="main-logo" onerror="this.onerror=null; this.src='logo.png';">
+                <span class="brand-text">MCOFFEE</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="shop.html" class="nav-link">شراء القهوة</a></li>
+                <li><a href="professional.html" class="nav-link active">تزويد القهوة</a></li>
+                <li><a href="shop.html#about" class="nav-link">من نحن</a></li>
+                <li><a href="shop.html#contact" class="nav-link">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-cart-wrapper">
+                <a href="shop.html" class="nav-cart-btn" aria-label="تصفح المتجر">
+                    <i class="fa-solid fa-store"></i>
+                </a>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="تنسيق القائمة">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Professional Hero & Form Section -->
+    <section class="pro-section">
+        <div class="video-overlay"></div>
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="video background.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+
+        <div class="pro-container" data-scroll>
+            
+            <div class="pro-card-glass">
+                <div class="pro-header">
+                    <span class="luxury-badge"><i class="fa-solid fa-briefcase"></i> Approvisionnement professionnel</span>
+                    <h1 class="pro-main-title">خلي قهوتك علينا</h1>
+                    <p class="pro-sub-title">عمر المعلومات ديالك وغادي نتواصلو معاك باش نوفرو ليك القهوة المناسبة.</p>
+                </div>
+
+                <!-- Confirmation Alert Message (Hidden by default) -->
+                <div id="pro-success-msg" class="pro-success-alert" style="display: none;">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <h3>تم إرسال الطلب بنجاح!</h3>
+                        <p>شكراً لك، توصلنا بالطلب ديالك وغادي نتواصلو معاك قريباً.</p>
+                    </div>
+                </div>
+
+                <!-- Professional Supply Form -->
+                <form id="pro-form" onsubmit="handleProSupplySubmit(event)">
+                    
+                    <div class="pro-form-grid">
+                        <div class="form-group">
+                            <label for="pro-fullname">الاسم الكامل <span class="req">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="fa-solid fa-user input-icon"></i>
+                                <input type="text" id="pro-fullname" required placeholder="أدخل اسمك الكامل أو اسم مؤسستك">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pro-phone">رقم الهاتف <span class="req">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="fa-solid fa-phone input-icon"></i>
+                                <input type="tel" id="pro-phone" required placeholder="06XXXXXXXX / 05XXXXXXXX">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pro-address">العنوان الكامل <span class="req">*</span></label>
+                        <div class="input-icon-wrapper">
+                            <i class="fa-solid fa-location-dot input-icon"></i>
+                            <textarea id="pro-address" rows="3" required placeholder="أدخل عنوان المقهى أو المطعم أو المدينة بالتفصيل"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pro-quantity">الكمية الشهرية <span class="req">*</span></label>
+                        <div class="input-icon-wrapper">
+                            <i class="fa-solid fa-boxes-stacked input-icon"></i>
+                            <input type="text" id="pro-quantity" required placeholder="مثال: 20 كجم / شهر أو 50 كجم / شهر">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold btn-block ripple-btn pro-submit-btn">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>إرسال الطلب</span>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="logo/logo.png" alt="MCOFFEE Logo" onerror="this.onerror=null; this.src='logo.png';">
+                    <span>MCOFFEE</span>
+                </a>
+                <p class="footer-text">العلامة التجارية الأرقى للقهوة المختارة بعناية. نعدكم دائماً بنكهة فريدة وجودة لا تضاهى.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>روابط السريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">شراء القهوة</a></li>
+                    <li><a href="professional.html">تزويد القهوة</a></li>
+                    <li><a href="shop.html#about">من نحن</a></li>
+                    <li><a href="shop.html#contact">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>تواصل معنا</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/212752506076" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/mcoffee.official?igsh=ODBhMGFjem5pMXBo" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>حقوق النشر © MCOFFEE جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/212752506076" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="اطلب عبر واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">تحدث معنا مباشرة</span>
+    </a>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

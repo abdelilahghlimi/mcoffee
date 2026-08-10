@@ -535,3 +535,44 @@ function openOrderFromCart() {
     openOrderModal(itemsSummary, priceFormatted);
 }
 
+/* --- 11. Handle Professional Supply Form Submission --- */
+function handleProSupplySubmit(event) {
+    event.preventDefault();
+
+    const fullname = document.getElementById('pro-fullname').value.trim();
+    const phone = document.getElementById('pro-phone').value.trim();
+    const address = document.getElementById('pro-address').value.trim();
+    const quantity = document.getElementById('pro-quantity').value.trim();
+
+    if (!fullname || !phone || !address || !quantity) {
+        alert('المرجو ملء جميع الحقول المطلوبة.');
+        return;
+    }
+
+    // Build WhatsApp message strictly formatted as requested
+    const message = `طلب تزويد بالقهوة ☕
+
+الاسم الكامل: ${fullname}
+الهاتف: ${phone}
+العنوان الكامل: ${address}
+الكمية الشهرية: ${quantity}`;
+
+    // Encode message for WhatsApp
+    const encodedMessage = encodeURIComponent(message);
+    const whatsappUrl = `https://wa.me/212752506076?text=${encodedMessage}`;
+
+    // Display confirmation message on the page
+    const alertBox = document.getElementById('pro-success-msg');
+    if (alertBox) {
+        alertBox.style.display = 'flex';
+        alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // Reset form fields
+    document.getElementById('pro-form').reset();
+
+    // Open WhatsApp link
+    window.open(whatsappUrl, '_blank');
+}
+
+
